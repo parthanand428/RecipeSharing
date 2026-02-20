@@ -1,8 +1,9 @@
 {
-  "homepage": "",
+  "homepage": "https://parthanand428.github.io/RecipeSharing",
   "name": "client",
   "private": true,
   "version": "0.0.0",
+  "author": "Parth Anand",
   "type": "module",
   "scripts": {
     "dev": "vite",
